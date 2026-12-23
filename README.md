@@ -15,6 +15,7 @@ Fixes I've sent:
 
 - [PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet/pull/5266): read negative currency text such as `-$5` and `($5)` in `VALUE()`
 - [hadolint](https://github.com/hadolint/hadolint/pull/1313): stop asking for `pipefail` in PowerShell Dockerfiles
+- [graby](https://github.com/j0k3r/graby/pull/415), the article extractor behind wallabag: fix broken responsive images
 - [bash-completion](https://github.com/scop/bash-completion/pull/1811): complete `make` targets when the Makefile has an empty `.SECONDARY:`
 - [Winetricks](https://github.com/Winetricks/winetricks/pull/2556): let the Indeo codecs install on current Wine again
 - [Prism](https://github.com/PrismJS/prism/pull/4296): stop the Autolinker plugin from turning encoded link text into live HTML
