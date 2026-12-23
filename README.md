@@ -14,8 +14,9 @@ I'm a software engineer. I build small web and Python tools that work without an
 Fixes I've sent:
 
 - [jquery-validation](https://github.com/jquery-validation/jquery-validation/pull/2543) (merged): don't read an empty `max` or `maxlength` as 0. Also sent: [apply rules to every selected field](https://github.com/jquery-validation/jquery-validation/pull/2544)
-- [FreshRSS](https://github.com/FreshRSS/FreshRSS/pull/9915) (merged): stop quoted searches such as `"-50%"` from turning into their opposite when saved in a filter. Also sent: [find text such as `"#1"` instead of a tag](https://github.com/FreshRSS/FreshRSS/pull/9921)
+- [FreshRSS](https://github.com/FreshRSS/FreshRSS/pull/9915) (merged): stop quoted searches such as `"-50%"` from turning into their opposite when saved in a filter. Also merged: [find text such as `"#1"` instead of a tag](https://github.com/FreshRSS/FreshRSS/pull/9921)
 - [RSS-Bridge](https://github.com/RSS-Bridge/rss-bridge/pull/5337) (merged): document two network settings
+- [HTML to Markdown](https://github.com/thephpleague/html-to-markdown/pull/313) for PHP: keep words apart where inline code has a line break
 - [Carbon](https://github.com/CarbonPHP/carbon/pull/242), the PHP date library: round correctly to steps such as 90 minutes or 18 months
 - [jsdiff](https://github.com/kpdecker/jsdiff/pull/777): keep spaces at the start or end of file names when reading Git patches
 - [PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet/pull/5266): read negative currency text such as `-$5` and `($5)` in `VALUE()`
