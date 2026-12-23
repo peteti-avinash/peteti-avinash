@@ -15,6 +15,7 @@ Fixes I've sent:
 
 - [PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet/pull/5266): read negative currency text such as `-$5` and `($5)` in `VALUE()`
 - [bash-completion](https://github.com/scop/bash-completion/pull/1811): complete `make` targets when the Makefile has an empty `.SECONDARY:`
+- [Winetricks](https://github.com/Winetricks/winetricks/pull/2556): let the Indeo codecs install on current Wine again
 - [Prism](https://github.com/PrismJS/prism/pull/4296): stop the Autolinker plugin from turning encoded link text into live HTML
 - [drawDB](https://github.com/drawdb-io/drawdb/pull/1281): keep `CURRENT_TIMESTAMP` defaults readable in the DBML editor and export
 - [Cboard](https://github.com/cboard-org/cboard/pull/2757): don't leave the Import button stuck when a file can't be read
