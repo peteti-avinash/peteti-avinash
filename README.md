@@ -1,0 +1,20 @@
+## Hi, I'm Avinash
+
+I'm a software engineer. I build small web and Python tools that work without an account or a server, and I fix bugs in open source projects I find useful.
+
+### Projects
+
+- **[Barabar](https://github.com/peteti-avinash/barabar)**: split group expenses offline, with UPI payments and Splitwise import. [Open the app](https://peteti-avinash.github.io/barabar/)
+- **[PlainAudit](https://github.com/peteti-avinash/plainaudit)**: turns any web page into an accessibility report a client can read. [See a sample](https://peteti-avinash.github.io/plainaudit/sample.html)
+- **[SureMarks](https://github.com/peteti-avinash/suremarks)**: a free practice test for the NISM Series VIII exam that shows which answers you were sure of and got wrong. [Take the test](https://peteti-avinash.github.io/suremarks/)
+- **[Occlusion-aware tracking](https://github.com/peteti-avinash/occlusion-aware-mot)**: following pedestrians through occlusion on MOT17, compared with a SORT baseline.
+
+### Open source
+
+Fixes I've sent:
+
+- [Prism](https://github.com/PrismJS/prism/pull/4296): stop the Autolinker plugin from turning encoded link text into live HTML
+- [drawDB](https://github.com/drawdb-io/drawdb/pull/1281): keep `CURRENT_TIMESTAMP` defaults readable in the DBML editor and export
+- [Cboard](https://github.com/cboard-org/cboard/pull/2757): don't leave the Import button stuck when a file can't be read
+
+[All my pull requests](https://github.com/search?q=author%3Apeteti-avinash+type%3Apr&type=pullrequests)
