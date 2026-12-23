@@ -15,6 +15,7 @@ Fixes I've sent:
 
 - [PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet/pull/5266): read negative currency text such as `-$5` and `($5)` in `VALUE()`
 - [js-beautify](https://github.com/beautifier/js-beautify/pull/2628): stop turning `<!--` comments into code
+- [jquery-validation](https://github.com/jquery-validation/jquery-validation/pull/2543): don't read an empty `max` or `maxlength` as 0
 - [hadolint](https://github.com/hadolint/hadolint/pull/1313): stop asking for `pipefail` in PowerShell Dockerfiles
 - [graby](https://github.com/j0k3r/graby/pull/415), the article extractor behind wallabag: fix broken responsive images
 - [bash-completion](https://github.com/scop/bash-completion/pull/1811): complete `make` targets when the Makefile has an empty `.SECONDARY:`
