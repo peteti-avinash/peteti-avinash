@@ -27,6 +27,6 @@ Fixes I've sent:
 - [Winetricks](https://github.com/Winetricks/winetricks/pull/2556): let the Indeo codecs install on current Wine again
 - [Prism](https://github.com/PrismJS/prism/pull/4296): stop the Autolinker plugin from turning encoded link text into live HTML
 - [drawDB](https://github.com/drawdb-io/drawdb/pull/1281): keep `CURRENT_TIMESTAMP` defaults readable in the DBML editor and export
-- [Cboard](https://github.com/cboard-org/cboard/pull/2757): don't leave the Import button stuck when a file can't be read
+- [Cboard](https://github.com/cboard-org/cboard/pull/2757) (merged): don't leave the Import button stuck when a file can't be read
 
 [All my pull requests](https://github.com/search?q=author%3Apeteti-avinash+type%3Apr&type=pullrequests)
