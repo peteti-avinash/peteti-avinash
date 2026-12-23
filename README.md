@@ -16,6 +16,7 @@ Fixes I've sent:
 - [jquery-validation](https://github.com/jquery-validation/jquery-validation/pull/2543) (merged): don't read an empty `max` or `maxlength` as 0. Also sent: [apply rules to every selected field](https://github.com/jquery-validation/jquery-validation/pull/2544)
 - [FreshRSS](https://github.com/FreshRSS/FreshRSS/pull/9915) (merged): stop quoted searches such as `"-50%"` from turning into their opposite when saved in a filter. Also sent: [find text such as `"#1"` instead of a tag](https://github.com/FreshRSS/FreshRSS/pull/9921)
 - [RSS-Bridge](https://github.com/RSS-Bridge/rss-bridge/pull/5337) (merged): document two network settings
+- [jsdiff](https://github.com/kpdecker/jsdiff/pull/777): keep spaces at the start or end of file names when reading Git patches
 - [PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet/pull/5266): read negative currency text such as `-$5` and `($5)` in `VALUE()`
 - [js-beautify](https://github.com/beautifier/js-beautify/pull/2628): stop turning `<!--` comments into code
 - [hadolint](https://github.com/hadolint/hadolint/pull/1313): stop asking for `pipefail` in PowerShell Dockerfiles
