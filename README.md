@@ -18,6 +18,7 @@ Fixes I've sent:
 - [jquery-validation](https://github.com/jquery-validation/jquery-validation/pull/2543) (merged): don't read an empty `max` or `maxlength` as 0. Also sent: [apply rules to every selected field](https://github.com/jquery-validation/jquery-validation/pull/2544)
 - [FreshRSS](https://github.com/FreshRSS/FreshRSS/pull/9915) (merged): stop quoted searches such as `"-50%"` from turning into their opposite when saved in a filter. Also merged: [find text such as `"#1"` instead of a tag](https://github.com/FreshRSS/FreshRSS/pull/9921)
 - [RSS-Bridge](https://github.com/RSS-Bridge/rss-bridge/pull/5337) (merged): document two network settings. Also sent: [keep apostrophes and hashtags in Instagram captions whole](https://github.com/RSS-Bridge/rss-bridge/pull/5343)
+- [laravel-backup](https://github.com/spatie/laravel-backup/pull/2024), backups for Laravel apps: backup verification no longer fails on broken symlinks and overlapping folders
 - [Assimp](https://github.com/assimp/assimp/pull/7223), 3D model import library: no crash on Irrlicht scenes with objects that have no material
 - [cpp-httplib](https://github.com/yhirose/cpp-httplib/pull/2746), HTTP server and client library for C++: accept compressed bodies of exactly the size limit
 - [ShellCheck](https://github.com/koalaman/shellcheck/pull/3700), finds bugs in shell scripts: no false errors for `${$-1}` and other changes to `$$`
@@ -34,7 +35,7 @@ Fixes I've sent:
 - [Carbon](https://github.com/CarbonPHP/carbon/pull/242), the PHP date library: round correctly to steps such as 90 minutes or 18 months
 - [jsdiff](https://github.com/kpdecker/jsdiff/pull/777): keep spaces at the start or end of file names when reading Git patches
 - [PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet/pull/5266): read negative currency text such as `-$5` and `($5)` in `VALUE()`
-- [js-beautify](https://github.com/beautifier/js-beautify/pull/2628): stop turning `<!--` comments into code
+- [js-beautify](https://github.com/beautifier/js-beautify/pull/2628) (merged): stop turning `<!--` comments into code
 - [hadolint](https://github.com/hadolint/hadolint/pull/1313): stop asking for `pipefail` in PowerShell Dockerfiles
 - [graby](https://github.com/j0k3r/graby/pull/415), the article extractor behind wallabag: fix broken responsive images
 - [bash-completion](https://github.com/scop/bash-completion/pull/1811): complete `make` targets when the Makefile has an empty `.SECONDARY:`
