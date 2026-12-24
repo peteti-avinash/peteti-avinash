@@ -18,6 +18,7 @@ Fixes I've sent:
 - [jquery-validation](https://github.com/jquery-validation/jquery-validation/pull/2543) (merged): don't read an empty `max` or `maxlength` as 0. Also sent: [apply rules to every selected field](https://github.com/jquery-validation/jquery-validation/pull/2544)
 - [FreshRSS](https://github.com/FreshRSS/FreshRSS/pull/9915) (merged): stop quoted searches such as `"-50%"` from turning into their opposite when saved in a filter. Also merged: [find text such as `"#1"` instead of a tag](https://github.com/FreshRSS/FreshRSS/pull/9921)
 - [RSS-Bridge](https://github.com/RSS-Bridge/rss-bridge/pull/5337) (merged): document two network settings. Also sent: [keep apostrophes and hashtags in Instagram captions whole](https://github.com/RSS-Bridge/rss-bridge/pull/5343)
+- [three-mesh-bvh](https://github.com/gkjohnson/three-mesh-bvh/pull/1062), fast raycasting and geometry queries for three.js: correct distances for triangles whose points are all on one line
 - [FreeScout](https://github.com/freescout-help-desk/freescout/pull/6012), a self-hosted help desk: keep the attachments of a saved reply when another user sends it
 - [ALE](https://github.com/dense-analysis/ale/pull/5193), code checking for Vim and Neovim: start one rust-analyzer per workspace instead of one per crate
 - [MySQLTuner](https://github.com/major/MySQLTuner-perl/pull/1073), tuning advice for MySQL and MariaDB: stop reporting locked system accounts as insecure
