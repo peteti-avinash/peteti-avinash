@@ -16,7 +16,7 @@ Fixes I've sent:
 - [jq](https://github.com/jqlang/jq/pull/3886) (merged), the command-line JSON processor: `frexp` returned a random exponent for infinity and nan on Alpine Linux
 - [jquery-validation](https://github.com/jquery-validation/jquery-validation/pull/2543) (merged): don't read an empty `max` or `maxlength` as 0. Also sent: [apply rules to every selected field](https://github.com/jquery-validation/jquery-validation/pull/2544)
 - [FreshRSS](https://github.com/FreshRSS/FreshRSS/pull/9915) (merged): stop quoted searches such as `"-50%"` from turning into their opposite when saved in a filter. Also merged: [find text such as `"#1"` instead of a tag](https://github.com/FreshRSS/FreshRSS/pull/9921)
-- [RSS-Bridge](https://github.com/RSS-Bridge/rss-bridge/pull/5337) (merged): document two network settings
+- [RSS-Bridge](https://github.com/RSS-Bridge/rss-bridge/pull/5337) (merged): document two network settings. Also sent: [keep apostrophes and hashtags in Instagram captions whole](https://github.com/RSS-Bridge/rss-bridge/pull/5343)
 - [Psalm](https://github.com/vimeo/psalm/pull/18322), a type checker for PHP: narrow the key and value types when a `Traversable<int, string>` is asserted
 - [LiquidJS](https://github.com/harttle/liquidjs/pull/1085), Shopify's template language in JavaScript: keep emoji whole in `first` and `last`
 - [cRonstrue](https://github.com/bradymholt/cRonstrue/pull/512), cron schedules in plain words: say minute or second in the Slovenian text
