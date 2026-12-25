@@ -1,9 +1,10 @@
 ## Hi, I'm Avinash
 
-I build small, free tools that work without an account, and I fix bugs in open source projects.
+I build small free tools and fix bugs in open source projects.
 
 **My tools**
 
+- [Real Download](https://peteti-avinash.github.io/real-download/): check if a download site or installer is real
 - [Barabar](https://peteti-avinash.github.io/barabar/): split group expenses offline
 - [draw.io to Mermaid](https://peteti-avinash.github.io/drawio-to-mermaid/): turn draw.io diagrams into Mermaid text
 - [PlainAudit](https://github.com/peteti-avinash/plainaudit): check a web page for accessibility problems
