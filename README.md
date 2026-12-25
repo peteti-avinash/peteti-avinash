@@ -18,6 +18,7 @@ Fixes I've sent:
 - [jquery-validation](https://github.com/jquery-validation/jquery-validation/pull/2543) (merged): don't read an empty `max` or `maxlength` as 0. Also sent: [apply rules to every selected field](https://github.com/jquery-validation/jquery-validation/pull/2544)
 - [FreshRSS](https://github.com/FreshRSS/FreshRSS/pull/9915) (merged): stop quoted searches such as `"-50%"` from turning into their opposite when saved in a filter. Also merged: [find text such as `"#1"` instead of a tag](https://github.com/FreshRSS/FreshRSS/pull/9921)
 - [RSS-Bridge](https://github.com/RSS-Bridge/rss-bridge/pull/5337) (merged): document two network settings. Also sent: [keep apostrophes and hashtags in Instagram captions whole](https://github.com/RSS-Bridge/rss-bridge/pull/5343)
+- [js-beautify](https://github.com/beautifier/js-beautify/pull/2653), code formatter for JavaScript, CSS and HTML: piping non-English text through the Python version no longer fails or garbles it
 - [laravel-medialibrary](https://github.com/spatie/laravel-medialibrary/pull/4012), file uploads for Laravel models: converted images attached to mails get the right name and type
 - [laravel-backup](https://github.com/spatie/laravel-backup/pull/2024), backups for Laravel apps: backup verification no longer fails on broken symlinks and overlapping folders
 - [Assimp](https://github.com/assimp/assimp/pull/7223), 3D model import library: no crash on Irrlicht scenes with objects that have no material
