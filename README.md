@@ -21,6 +21,7 @@ Fixes I've sent:
 - [jquery-validation](https://github.com/jquery-validation/jquery-validation/pull/2543) (merged): don't read an empty `max` or `maxlength` as 0. Also sent: [apply rules to every selected field](https://github.com/jquery-validation/jquery-validation/pull/2544)
 - [FreshRSS](https://github.com/FreshRSS/FreshRSS/pull/9915) (merged): stop quoted searches such as `"-50%"` from turning into their opposite when saved in a filter. Also merged: [find text such as `"#1"` instead of a tag](https://github.com/FreshRSS/FreshRSS/pull/9921)
 - [RSS-Bridge](https://github.com/RSS-Bridge/rss-bridge/pull/5337) (merged): document two network settings. Also sent: [keep apostrophes and hashtags in Instagram captions whole](https://github.com/RSS-Bridge/rss-bridge/pull/5343)
+- [SnappyMail](https://github.com/the-djmaze/snappymail/pull/2249), webmail client: updates an outdated extension that stopped activation and upgrades on Nextcloud 35
 - [Glance](https://github.com/glanceapp/glance/pull/1200), self-hosted dashboard: shows the Pi-hole graph when less than 24 hours of history is returned
 - [HestiaCP](https://github.com/hestiacp/hestiacp/pull/6230), web hosting control panel: a failed WordPress quick install is no longer reported as a success
 - [js-beautify](https://github.com/beautifier/js-beautify/pull/2653), code formatter for JavaScript, CSS and HTML: piping non-English text through the Python version no longer fails or garbles it
