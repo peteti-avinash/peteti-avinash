@@ -4,6 +4,7 @@ I'm a software engineer. I build small web and Python tools that work without an
 
 ### Projects
 
+- **[draw.io to Mermaid](https://github.com/peteti-avinash/drawio-to-mermaid)**: turns draw.io flowcharts, class, ER and sequence diagrams into Mermaid text, without uploading them. [Open the converter](https://peteti-avinash.github.io/drawio-to-mermaid/)
 - **[Barabar](https://github.com/peteti-avinash/barabar)**: split group expenses offline, with UPI payments and Splitwise import. [Open the app](https://peteti-avinash.github.io/barabar/)
 - **[PlainAudit](https://github.com/peteti-avinash/plainaudit)**: turns any web page into an accessibility report a client can read. [See a sample](https://peteti-avinash.github.io/plainaudit/sample.html)
 - **[SureMarks](https://github.com/peteti-avinash/suremarks)**: a free practice test for the NISM Series VIII exam that shows which answers you were sure of and got wrong. [Take the test](https://peteti-avinash.github.io/suremarks/)
@@ -14,6 +15,8 @@ I'm a software engineer. I build small web and Python tools that work without an
 Fixes I've sent:
 
 - [jq](https://github.com/jqlang/jq/pull/3886) (merged), the command-line JSON processor: `frexp` returned a random exponent for infinity and nan on Alpine Linux
+- Sent to jq as well: [read fractional seconds with `%f` in `strptime`](https://github.com/jqlang/jq/pull/3891), asked for since 2017
+- [Commitizen](https://github.com/commitizen/cz-cli/pull/1082), prompts for commit messages: run the pre-commit hook before the questions instead of after
 - [Refined GitHub](https://github.com/refined-github/refined-github/pull/10490) (merged), a browser extension that improves GitHub: show the join date on profiles that load slowly
 - [jquery-validation](https://github.com/jquery-validation/jquery-validation/pull/2543) (merged): don't read an empty `max` or `maxlength` as 0. Also sent: [apply rules to every selected field](https://github.com/jquery-validation/jquery-validation/pull/2544)
 - [FreshRSS](https://github.com/FreshRSS/FreshRSS/pull/9915) (merged): stop quoted searches such as `"-50%"` from turning into their opposite when saved in a filter. Also merged: [find text such as `"#1"` instead of a tag](https://github.com/FreshRSS/FreshRSS/pull/9921)
