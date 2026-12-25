@@ -5,6 +5,7 @@ I'm a software engineer. I build small web and Python tools that work without an
 ### Projects
 
 - **[draw.io to Mermaid](https://github.com/peteti-avinash/drawio-to-mermaid)**: turns draw.io flowcharts, class, ER and sequence diagrams into Mermaid text, without uploading them. [Open the converter](https://peteti-avinash.github.io/drawio-to-mermaid/)
+- **[audit-overrides](https://github.com/peteti-avinash/audit-overrides)**: fixes the vulnerable nested packages that `npm audit fix` leaves behind, and drops the updates that break your tests.
 - **[Barabar](https://github.com/peteti-avinash/barabar)**: split group expenses offline, with UPI payments and Splitwise import. [Open the app](https://peteti-avinash.github.io/barabar/)
 - **[PlainAudit](https://github.com/peteti-avinash/plainaudit)**: turns any web page into an accessibility report a client can read. [See a sample](https://peteti-avinash.github.io/plainaudit/sample.html)
 - **[SureMarks](https://github.com/peteti-avinash/suremarks)**: a free practice test for the NISM Series VIII exam that shows which answers you were sure of and got wrong. [Take the test](https://peteti-avinash.github.io/suremarks/)
