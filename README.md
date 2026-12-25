@@ -30,8 +30,8 @@ Fixes I've sent:
 - [ShellCheck](https://github.com/koalaman/shellcheck/pull/3700), finds bugs in shell scripts: no false errors for `${$-1}` and other changes to `$$`
 - [dompdf](https://github.com/dompdf/dompdf/pull/3881), HTML to PDF converter for PHP: no blank first page when the first element asks for a page break
 - [three-mesh-bvh](https://github.com/gkjohnson/three-mesh-bvh/pull/1062), fast raycasting and geometry queries for three.js: correct distances for triangles whose points are all on one line
-- [FreeScout](https://github.com/freescout-help-desk/freescout/pull/6012), a self-hosted help desk: keep the attachments of a saved reply when another user sends it
-- [ALE](https://github.com/dense-analysis/ale/pull/5193), code checking for Vim and Neovim: start one rust-analyzer per workspace instead of one per crate
+- [FreeScout](https://github.com/freescout-help-desk/freescout/pull/6012) (merged), a self-hosted help desk: keep the attachments of a saved reply when another user sends it
+- [ALE](https://github.com/dense-analysis/ale/pull/5193) (merged), code checking for Vim and Neovim: start one rust-analyzer per workspace instead of one per crate
 - [MySQLTuner](https://github.com/major/MySQLTuner-perl/pull/1073), tuning advice for MySQL and MariaDB: stop reporting locked system accounts as insecure
 - [Psalm](https://github.com/vimeo/psalm/pull/18322), a type checker for PHP: narrow the key and value types when a `Traversable<int, string>` is asserted
 - [LiquidJS](https://github.com/harttle/liquidjs/pull/1085), Shopify's template language in JavaScript: keep emoji whole in `first` and `last`
